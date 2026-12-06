@@ -16,8 +16,8 @@ window.SITE = {
 
   /* Supabase (login e cadastro de verdade).
      Deixe vazio para rodar em MODO DEMONSTRAÇÃO (dados só no navegador). */
-  supabaseUrl: '',
-  supabaseKey: '',
+  supabaseUrl: 'https://artejxudvvhidasvuaqg.supabase.co',
+  supabaseKey: 'sb_publishable__1ckb_t5raJvNs2lZtjCow_haHQvBIa',
 
   /* Catálogo de projetos. Para adicionar um novo, copie um bloco.
      Com Supabase configurado, o catálogo é lido do banco (tabela projetos) e este bloco só serve de reserva.
