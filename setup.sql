@@ -82,8 +82,23 @@ insert into public.projetos (nome, categoria, status, icone, descricao, tags, ur
   array['Supabase','Realtime','IA','Gamificação'], null, 1),
  ('AgendaFácil', 'Agendamento online', 'Disponível para venda', '📅',
   'Sistema de agendamento white-label para barbearias, clínicas e estúdios, com página pública do cliente e confirmação por WhatsApp.',
-  array['Supabase','White-label','WhatsApp'], null, 2)
+  array['Supabase','White-label','WhatsApp'], null, 2),
+ ('Portfólio Lucas da Conceição', 'Portfólio interativo', 'Concluído', '🚀',
+  'Portfólio pessoal com partículas 3D que mudam de forma e reagem ao mouse, esfera de tecnologias, terminal interativo, paleta de comandos (Ctrl+K) e PWA instalável.',
+  array['Three.js','WebGL','PWA','JavaScript'], null, 3),
+ ('ForgeMenu', 'Cardápio digital', 'Disponível para venda', '🍔',
+  'Cardápio digital com QR Code, Pix e painel de pedidos em tempo real com alerta sonoro, relatórios e QR por mesa. Funciona em modo demonstração ou com Supabase.',
+  array['Supabase','Realtime','Pix','PWA'], 'https://forgemenu.vercel.app/', 4),
+ ('ForgeDay', 'Rotina e produtividade', 'Disponível para venda', '✅',
+  'App de rotina com agenda, tarefas, hábitos com sequência e foco Pomodoro. Instalável no celular (PWA) e funciona offline.',
+  array['PWA','Offline','JavaScript'], 'https://forgeday-ruby.vercel.app/', 5),
+ ('ForgeCRM', 'Funil de vendas e clientes', 'Disponível para venda', '🧲',
+  'Mini CRM com funil de vendas em kanban, cadastro de clientes, histórico de interações, follow-ups e painel de resultados.',
+  array['PWA','Kanban','Offline','JavaScript'], null, 6)
 on conflict (nome) do nothing;
+
+-- Se o ForgeMenu já estava cadastrado, garante o link dele:
+update public.projetos set url = 'https://forgemenu.vercel.app/' where nome = 'ForgeMenu' and (url is null or url = '');
 
 -- Para ver seus dados depois:
 --   Table Editor > profiles  (clientes cadastrados)

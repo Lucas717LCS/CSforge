@@ -16,8 +16,8 @@ window.SITE = {
 
   /* Supabase (login e cadastro de verdade).
      Deixe vazio para rodar em MODO DEMONSTRAÇÃO (dados só no navegador). */
-  supabaseUrl: 'https://artejxudvvhidasvuaqg.supabase.co',
-  supabaseKey: 'sb_publishable__1ckb_t5raJvNs2lZtjCow_haHQvBIa',
+  supabaseUrl: '',
+  supabaseKey: '',
 
   /* Catálogo de projetos. Para adicionar um novo, copie um bloco.
      Com Supabase configurado, o catálogo é lido do banco (tabela projetos) e este bloco só serve de reserva.
@@ -39,6 +39,42 @@ window.SITE = {
       icone: '📅',
       descricao: 'Sistema de agendamento white-label para barbearias, clínicas e estúdios, com página pública do cliente e confirmação por WhatsApp.',
       tags: ['Supabase', 'White-label', 'WhatsApp'],
+      url: ''
+    },
+    {
+      nome: 'Portfólio Lucas da Conceição',
+      categoria: 'Portfólio interativo',
+      status: 'Concluído',
+      icone: '🚀',
+      descricao: 'Portfólio pessoal com partículas 3D que mudam de forma e reagem ao mouse, esfera de tecnologias, terminal interativo, paleta de comandos (Ctrl+K) e PWA instalável.',
+      tags: ['Three.js', 'WebGL', 'PWA', 'JavaScript'],
+      url: ''
+    },
+    {
+      nome: 'ForgeMenu',
+      categoria: 'Cardápio digital',
+      status: 'Disponível para venda',
+      icone: '🍔',
+      descricao: 'Cardápio digital com QR Code, Pix e painel de pedidos em tempo real com alerta sonoro, relatórios e QR por mesa. Funciona em modo demonstração ou com Supabase.',
+      tags: ['Supabase', 'Realtime', 'Pix', 'PWA'],
+      url: 'https://forgemenu.vercel.app/'
+    },
+    {
+      nome: 'ForgeDay',
+      categoria: 'Rotina e produtividade',
+      status: 'Disponível para venda',
+      icone: '✅',
+      descricao: 'App de rotina com agenda, tarefas, hábitos com sequência e foco Pomodoro. Instalável no celular (PWA) e funciona offline.',
+      tags: ['PWA', 'Offline', 'JavaScript'],
+      url: 'https://forgeday-ruby.vercel.app/'
+    },
+    {
+      nome: 'ForgeCRM',
+      categoria: 'Funil de vendas e clientes',
+      status: 'Disponível para venda',
+      icone: '🧲',
+      descricao: 'Mini CRM com funil de vendas em kanban, cadastro de clientes, histórico de interações, follow-ups e painel de resultados.',
+      tags: ['PWA', 'Kanban', 'Offline', 'JavaScript'],
       url: ''
     }
   ],

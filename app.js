@@ -96,11 +96,12 @@
     else { $('bEntrar').onclick = () => openModal('login'); $('bCriar').onclick = () => openModal('cad'); }
   }
 
+  const LOGOS = { 'ForgeMenu': 'logo-forgemenu.png', 'ForgeDay': 'logo-forgeday.png', 'ForgeCRM': 'logo-forgecrm.png' };
   function renderProjetos(){
     $('gridProjetos').innerHTML = lista.map((p, i) => {
       const body = `
         <span class="status">${esc(p.status)}</span>
-        <div class="ic">${p.icone}</div>
+        <div class="ic ${LOGOS[p.nome] ? 'has-logo' : ''}">${LOGOS[p.nome] ? `<img src="${LOGOS[p.nome]}" alt="${esc(p.nome)}">` : p.icone}</div>
         <h3>${esc(p.nome)}</h3>
         <div class="cat">${esc(p.categoria)}</div>
         <p>${esc(p.descricao)}</p>
