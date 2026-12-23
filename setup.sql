@@ -94,7 +94,10 @@ insert into public.projetos (nome, categoria, status, icone, descricao, tags, ur
   array['PWA','Offline','JavaScript'], 'https://forgeday-ruby.vercel.app/', 5),
  ('ForgeCRM', 'Funil de vendas e clientes', 'Disponível para venda', '🧲',
   'Mini CRM com funil de vendas em kanban, cadastro de clientes, histórico de interações, follow-ups e painel de resultados.',
-  array['PWA','Kanban','Offline','JavaScript'], null, 6)
+  array['PWA','Kanban','Offline','JavaScript'], null, 6),
+ ('ForgeRush', 'Jogo web 3D', 'Disponível para venda', '🎮',
+  'Jogo arcade 3D neon em Three.js: corredor infinito com obstáculos, power-ups, ranking e controles por teclado ou toque. Instalável (PWA) e funciona offline.',
+  array['Three.js','WebGL','PWA','JavaScript'], null, 7)
 on conflict (nome) do nothing;
 
 -- Se o ForgeMenu já estava cadastrado, garante o link dele:

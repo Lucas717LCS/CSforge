@@ -76,6 +76,15 @@ window.SITE = {
       descricao: 'Mini CRM com funil de vendas em kanban, cadastro de clientes, histórico de interações, follow-ups e painel de resultados.',
       tags: ['PWA', 'Kanban', 'Offline', 'JavaScript'],
       url: ''
+    },
+    {
+      nome: 'ForgeRush',
+      categoria: 'Jogo web 3D',
+      status: 'Disponível para venda',
+      icone: '🎮',
+      descricao: 'Jogo arcade 3D neon em Three.js: corredor infinito com obstáculos, power-ups, ranking e controles por teclado ou toque. Instalável (PWA) e funciona offline.',
+      tags: ['Three.js', 'WebGL', 'PWA', 'JavaScript'],
+      url: ''
     }
   ],
 

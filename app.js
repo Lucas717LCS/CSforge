@@ -96,7 +96,7 @@
     else { $('bEntrar').onclick = () => openModal('login'); $('bCriar').onclick = () => openModal('cad'); }
   }
 
-  const LOGOS = { 'ForgeMenu': 'logo-forgemenu.png', 'ForgeDay': 'logo-forgeday.png', 'ForgeCRM': 'logo-forgecrm.png' };
+  const LOGOS = { 'ForgeMenu': 'logo-forgemenu.png', 'ForgeDay': 'logo-forgeday.png', 'ForgeCRM': 'logo-forgecrm.png', 'ForgeRush': 'logo-forgerush.png' };
   function renderProjetos(){
     $('gridProjetos').innerHTML = lista.map((p, i) => {
       const body = `
